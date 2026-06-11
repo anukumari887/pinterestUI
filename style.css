@@ -1,0 +1,576 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.navbar {
+    height: 13vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    position: fixed;
+    background-color: white;
+}
+.pin {
+    height: 100%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.pin .logo1 {
+   display: flex;
+   align-items: center;
+   gap: 3px;
+}
+.pin i {
+    font-size: 20px;
+}
+.pin h2{
+    font-size: 20px;
+    color: rgb(231, 15, 15);
+}
+.pin h4 {
+    font-weight: 500;
+}
+.log {
+    height: 100%;
+    width: 50%;
+     display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: flex-end;
+}
+.log button {
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    font-size: 16px;
+    background-color: white;
+}
+.log button:hover {
+    background-color: rgb(246, 246, 246);
+}
+.log .in button{
+    background-color: rgb(222, 24, 24);
+    color: white;
+}
+.log .in button:hover{
+    background-color: rgb(202, 37, 37);
+}
+.log :last-child{
+    background-color: rgb(214, 214, 214);
+}
+.log :last-child:hover{
+    background-color: rgb(206, 206, 206);
+}
+
+.menu {
+    height: 100%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    z-index: 6;
+}
+
+.lines {
+    height: 2px;
+    width: 30%;
+    background-color: black;
+     transition: all ease 0.3s;
+}
+
+.menu-opt {
+    height: 100%;
+    width: 7%;
+    top: 100%;
+    /* background-color: rgb(222, 183, 183); */
+    position: absolute;
+    right: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    display: none;
+    /* z-index: 4; */
+    transition: all ease 0.3s;
+}
+
+.hero {
+    height: 87vh;
+    width: 100%;
+    display: flex;
+}
+
+.hero .fpart {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 50px;
+    padding-left: 90px;
+    /* background-color: red; */
+}
+
+.fpart h1 {
+    font-size: 50px;
+    line-height: 50px;
+}
+.hero .spart {
+    height: 100%;
+    width: 50%;
+    /* background-color: rgb(117, 161, 183); */
+  padding-left: 50px;
+  padding-right: 60px;
+    border-radius: 20px;
+}
+
+.spart img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.join {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    gap: 20px;
+}
+.join button {
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    font-size: 16px;
+}
+.join :first-child {
+    background-color: rgb(217, 30, 30);
+    color: white;
+}
+.join :first-child:hover {
+    background-color: rgb(201, 28, 28);
+}
+.join :last-child:hover {
+    background-color: rgb(231, 231, 231);
+}
+
+.hero .spart {
+    height: 100%;
+    width: 50%;
+}
+
+.ideas {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+   padding-right: 50px;
+    background-color: #FEFEFD;
+}
+
+.ideas h1 {
+    font-size: 50px;
+}
+
+.ideas p {
+    font-size: 20px;
+}
+
+.tone {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+      padding-left: 50px;
+      padding-right: 40px;
+      gap: 80px;
+}
+.bold {
+    height: 90%;
+    width: 50%;
+    border-radius: 25px;
+    margin: 10px;
+}
+.bold img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+.try {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding-right: 90px;
+}
+.try1 h1 {
+    font-size: 40px;
+}
+.try2 p {
+    font-size: 20px;
+}
+.try3 button {
+    padding: 15px;
+    font-size: 16px;
+    background-color: rgb(219, 43, 43);
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+.try3 button:hover {
+    background-color: rgb(201, 28, 28);
+}
+
+.group {
+     height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+      padding-left: 60px;
+      padding-right: 40px;
+      gap: 20px;
+}
+
+.account {
+     height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.account1 h1 {
+    font-size: 40px;
+}
+.account2 p {
+    font-size: 20px;
+}
+
+.account3 button {
+    padding: 15px;
+    font-size: 16px;
+    background-color: rgb(219, 43, 43);
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+.account3 button:hover {
+    background-color: rgb(201, 28, 28);
+}
+
+.space {
+    height: 90%;
+    width: 50%;
+    background-color: #F0F0EB;
+    border-radius: 20px;
+}
+.space img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.cherry {
+   height: 120vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+    padding-right: 40px;
+    gap: 80px;
+}
+
+.look {
+     height: 80%;
+    width: 50%;
+    border-radius: 20px;
+    background-color:#F0F0EB;
+}
+.look img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.Search {
+     height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+.Search1 h1 {
+    font-size: 40px;
+}
+.Search2 p {
+    font-size: 20px;
+}
+
+.Search3 button{
+    padding: 15px;
+    font-size: 16px;
+    background-color: rgb(219, 43, 43);
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+.Search3 button:hover {
+    background-color: rgb(201, 28, 28);
+}
+.image {
+    height: 130vh;
+    width: 100%;
+     position: relative;
+}
+.org {
+    height: 130vh;
+    width: 100%;
+    background-color: hotpink;
+}
+.org img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.over {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(6, 6, 6, 0.374);
+    position: absolute;
+    top: 0%;
+    display: flex;
+}
+.get {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 50px;
+    padding-right: 10px;
+}
+.get h1 {
+    color: white;
+    font-size: 70px;
+}
+.find {
+    height: 80%;
+    width: 50%;
+    background-color: rgb(255, 255, 255);
+    margin: 100px;
+    border-radius: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.d1 {
+    height: 30%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     border-radius: 45px;
+}
+.d1 i {
+       display: flex;
+    flex-direction: column;
+    justify-content: center;
+     border-radius: 45px;
+    font-size: 35px;
+}
+.d2 {
+    height: 10%;
+    width: 100%;
+    padding-left: 150px;
+}
+.d2 input {
+    padding: 10px 40px;
+     border-radius: 15px;
+     border: solid 1px gray;
+}
+.d3 {
+    height: 15%;
+    width: 100%;
+    padding-left: 150px;
+}
+.d3 input {
+    padding: 10px 40px;
+     border-radius: 15px;
+     border: solid 1px gray;
+}
+.d4 {
+    height: 10%;
+    width: 100%;
+    padding-left: 150px;
+}
+.d4 button{
+    padding: 10px;
+    font-size: 15px;
+    background-color: white;
+    border: none;
+    
+}
+.d5 {
+    height: 20%;
+    width: 100%;
+    padding-left: 150px;
+}
+.d5 input {
+   padding: 10px 40px;
+     border-radius: 15px;
+     border: solid 1px gray;
+}
+.d6 {
+    height: 15%;
+    width: 100%;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.d6 button {
+    padding: 10px 95px 10px 90px;
+    border-radius: 15px;
+    background-color: rgb(237, 36, 36);
+    color: white;
+    border: none;
+}
+.d6 button:hover {
+    background-color: rgb(201, 28, 28);
+}
+.d7 {
+    height: 15%;
+    width: 100%;
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.d7 button {
+    padding: 10px 45px 10px 45px;
+    border-radius: 15px;
+    background-color: #DADAD3;
+     border: solid 1px gray;
+}
+.d8 {
+    height: 15%;
+    width: 100%;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.d8 p {
+    font-size: 12px;
+    color: gray;
+}
+.d8 p span {
+    text-decoration: underline;
+}
+.d9 {
+    height: 15%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.d9 p span {
+    font-weight: 500;
+}
+.d10 {
+    height: 15%;
+    width: 100%;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #E5E5E0;
+     border-radius: 0px 0px 45px 45px;
+}
+
+
+.footer {
+    height: 85vh;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+     color: white;
+}
+
+.pre {
+    height: 100%;
+    width: 50%;
+     padding-top: 90px;
+     padding-bottom: 110px;
+     padding-left: 150px;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+}
+.pre2 p {
+    font-size: 13px
+}
+
+.list {
+    height: 100%;
+    width: 50%;
+     padding-top: 80px;
+    display: flex;
+    gap: 110px;
+}
+
+.list .li1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.li1 :first-child {
+    font-weight: 700;
+}
+.list .li2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.li2 :first-child {
+    font-weight: 700;
+}
+.list .li3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.li3 :first-child {
+    font-weight: 700;
+}
